@@ -1,0 +1,14 @@
+tests/ops/test_log_linear_attn.py
+  h_0bb404dafc1350 68,70-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e955b222bd436096a1f3bfcb5da3712a64c1db3f",
+  "prompts": {},
+  "humans": {
+    "h_0bb404dafc1350": {
+      "author": "wangyeda.3"
+    }
+  }
+}
